@@ -1,0 +1,1042 @@
+Field Parameters
+Initial Children - Left Side:20 Right Side:20
+Teacher - Time before flipping direction:10
+Child 0 - Crossing Time:20 Rest Time:20 Crossing Count:10 Initial Direction:LEFT->RIGHT
+Child 1 - Crossing Time:20 Rest Time:20 Crossing Count:10 Initial Direction:LEFT->RIGHT
+Child 2 - Crossing Time:20 Rest Time:20 Crossing Count:10 Initial Direction:LEFT->RIGHT
+Child 3 - Crossing Time:20 Rest Time:20 Crossing Count:10 Initial Direction:LEFT->RIGHT
+Child 4 - Crossing Time:20 Rest Time:20 Crossing Count:10 Initial Direction:LEFT->RIGHT
+Child 5 - Crossing Time:20 Rest Time:20 Crossing Count:10 Initial Direction:LEFT->RIGHT
+Child 6 - Crossing Time:20 Rest Time:20 Crossing Count:10 Initial Direction:LEFT->RIGHT
+Child 7 - Crossing Time:20 Rest Time:20 Crossing Count:10 Initial Direction:LEFT->RIGHT
+Child 8 - Crossing Time:20 Rest Time:20 Crossing Count:10 Initial Direction:LEFT->RIGHT
+Child 9 - Crossing Time:20 Rest Time:20 Crossing Count:10 Initial Direction:LEFT->RIGHT
+Child 10 - Crossing Time:20 Rest Time:20 Crossing Count:10 Initial Direction:LEFT->RIGHT
+Child 11 - Crossing Time:20 Rest Time:20 Crossing Count:10 Initial Direction:LEFT->RIGHT
+Child 12 - Crossing Time:20 Rest Time:20 Crossing Count:10 Initial Direction:LEFT->RIGHT
+Child 13 - Crossing Time:20 Rest Time:20 Crossing Count:10 Initial Direction:LEFT->RIGHT
+Child 14 - Crossing Time:20 Rest Time:20 Crossing Count:10 Initial Direction:LEFT->RIGHT
+Child 15 - Crossing Time:20 Rest Time:20 Crossing Count:10 Initial Direction:LEFT->RIGHT
+Child 16 - Crossing Time:20 Rest Time:20 Crossing Count:10 Initial Direction:LEFT->RIGHT
+Child 17 - Crossing Time:20 Rest Time:20 Crossing Count:10 Initial Direction:LEFT->RIGHT
+Child 18 - Crossing Time:20 Rest Time:20 Crossing Count:10 Initial Direction:LEFT->RIGHT
+Child 19 - Crossing Time:20 Rest Time:20 Crossing Count:10 Initial Direction:LEFT->RIGHT
+Child 20 - Crossing Time:20 Rest Time:20 Crossing Count:10 Initial Direction:RIGHT->LEFT
+Child 21 - Crossing Time:20 Rest Time:20 Crossing Count:10 Initial Direction:RIGHT->LEFT
+Child 22 - Crossing Time:20 Rest Time:20 Crossing Count:10 Initial Direction:RIGHT->LEFT
+Child 23 - Crossing Time:20 Rest Time:20 Crossing Count:10 Initial Direction:RIGHT->LEFT
+Child 24 - Crossing Time:20 Rest Time:20 Crossing Count:10 Initial Direction:RIGHT->LEFT
+Child 25 - Crossing Time:20 Rest Time:20 Crossing Count:10 Initial Direction:RIGHT->LEFT
+Child 26 - Crossing Time:20 Rest Time:20 Crossing Count:10 Initial Direction:RIGHT->LEFT
+Child 27 - Crossing Time:20 Rest Time:20 Crossing Count:10 Initial Direction:RIGHT->LEFT
+Child 28 - Crossing Time:20 Rest Time:20 Crossing Count:10 Initial Direction:RIGHT->LEFT
+Child 29 - Crossing Time:20 Rest Time:20 Crossing Count:10 Initial Direction:RIGHT->LEFT
+Child 30 - Crossing Time:20 Rest Time:20 Crossing Count:10 Initial Direction:RIGHT->LEFT
+Child 31 - Crossing Time:20 Rest Time:20 Crossing Count:10 Initial Direction:RIGHT->LEFT
+Child 32 - Crossing Time:20 Rest Time:20 Crossing Count:10 Initial Direction:RIGHT->LEFT
+Child 33 - Crossing Time:20 Rest Time:20 Crossing Count:10 Initial Direction:RIGHT->LEFT
+Child 34 - Crossing Time:20 Rest Time:20 Crossing Count:10 Initial Direction:RIGHT->LEFT
+Child 35 - Crossing Time:20 Rest Time:20 Crossing Count:10 Initial Direction:RIGHT->LEFT
+Child 36 - Crossing Time:20 Rest Time:20 Crossing Count:10 Initial Direction:RIGHT->LEFT
+Child 37 - Crossing Time:20 Rest Time:20 Crossing Count:10 Initial Direction:RIGHT->LEFT
+Child 38 - Crossing Time:20 Rest Time:20 Crossing Count:10 Initial Direction:RIGHT->LEFT
+Child 39 - Crossing Time:20 Rest Time:20 Crossing Count:10 Initial Direction:RIGHT->LEFT
+Teacher indicating safe to run LEFT->RIGHT
+Child 15 entering the field traveling: LEFT->RIGHT Crossings Remaining 10 Children on field: 1
+Child 0 entering the field traveling: LEFT->RIGHT Crossings Remaining 10 Children on field: 2
+Child 1 entering the field traveling: LEFT->RIGHT Crossings Remaining 10 Children on field: 3
+Child 13 entering the field traveling: LEFT->RIGHT Crossings Remaining 10 Children on field: 4
+Child 14 entering the field traveling: LEFT->RIGHT Crossings Remaining 10 Children on field: 5
+Child 8 entering the field traveling: LEFT->RIGHT Crossings Remaining 10 Children on field: 6
+Child 12 entering the field traveling: LEFT->RIGHT Crossings Remaining 10 Children on field: 7
+Child 16 entering the field traveling: LEFT->RIGHT Crossings Remaining 10 Children on field: 8
+Child 11 entering the field traveling: LEFT->RIGHT Crossings Remaining 10 Children on field: 9
+Child 14 exiting the field traveling: LEFT->RIGHT Children on Field: 8
+Child 4 entering the field traveling: LEFT->RIGHT Crossings Remaining 10 Children on field: 9
+Child 2 entering the field traveling: LEFT->RIGHT Crossings Remaining 10 Children on field: 10
+Child 6 entering the field traveling: LEFT->RIGHT Crossings Remaining 10 Children on field: 11
+Child 12 exiting the field traveling: LEFT->RIGHT Children on Field: 10
+Child 18 entering the field traveling: LEFT->RIGHT Crossings Remaining 10 Children on field: 11
+Child 4 exiting the field traveling: LEFT->RIGHT Children on Field: 10
+Child 16 exiting the field traveling: LEFT->RIGHT Children on Field: 9
+Child 10 entering the field traveling: LEFT->RIGHT Crossings Remaining 10 Children on field: 10
+Child 6 exiting the field traveling: LEFT->RIGHT Children on Field: 9
+Child 2 exiting the field traveling: LEFT->RIGHT Children on Field: 8
+Child 8 exiting the field traveling: LEFT->RIGHT Children on Field: 7
+Child 18 exiting the field traveling: LEFT->RIGHT Children on Field: 6
+Child 10 exiting the field traveling: LEFT->RIGHT Children on Field: 5
+Child 19 entering the field traveling: LEFT->RIGHT Crossings Remaining 10 Children on field: 6
+Child 9 entering the field traveling: LEFT->RIGHT Crossings Remaining 10 Children on field: 7
+Child 19 exiting the field traveling: LEFT->RIGHT Children on Field: 6
+Child 5 entering the field traveling: LEFT->RIGHT Crossings Remaining 10 Children on field: 7
+Child 3 entering the field traveling: LEFT->RIGHT Crossings Remaining 10 Children on field: 8
+Child 17 entering the field traveling: LEFT->RIGHT Crossings Remaining 10 Children on field: 9
+Child 7 entering the field traveling: LEFT->RIGHT Crossings Remaining 10 Children on field: 10
+Teacher indicating unsafe to run
+Child 0 exiting the field traveling: LEFT->RIGHT Children on Field: 9
+Child 5 exiting the field traveling: LEFT->RIGHT Children on Field: 8
+Child 17 exiting the field traveling: LEFT->RIGHT Children on Field: 7
+Child 7 exiting the field traveling: LEFT->RIGHT Children on Field: 6
+Child 9 exiting the field traveling: LEFT->RIGHT Children on Field: 5
+Child 13 exiting the field traveling: LEFT->RIGHT Children on Field: 4
+Child 1 exiting the field traveling: LEFT->RIGHT Children on Field: 3
+Child 15 exiting the field traveling: LEFT->RIGHT Children on Field: 2
+Child 11 exiting the field traveling: LEFT->RIGHT Children on Field: 1
+Child 3 exiting the field traveling: LEFT->RIGHT Children on Field: 0
+Teacher sees field is clear
+Teacher indicating safe to run RIGHT->LEFT
+Child 15 entering the field traveling: RIGHT->LEFT Crossings Remaining 9 Children on field: 1
+Child 0 entering the field traveling: RIGHT->LEFT Crossings Remaining 9 Children on field: 2
+Child 27 entering the field traveling: RIGHT->LEFT Crossings Remaining 10 Children on field: 3
+Child 31 entering the field traveling: RIGHT->LEFT Crossings Remaining 10 Children on field: 4
+Child 29 entering the field traveling: RIGHT->LEFT Crossings Remaining 10 Children on field: 5
+Child 21 entering the field traveling: RIGHT->LEFT Crossings Remaining 10 Children on field: 6
+Child 28 entering the field traveling: RIGHT->LEFT Crossings Remaining 10 Children on field: 7
+Child 11 entering the field traveling: RIGHT->LEFT Crossings Remaining 9 Children on field: 8
+Child 22 entering the field traveling: RIGHT->LEFT Crossings Remaining 10 Children on field: 9
+Child 38 entering the field traveling: RIGHT->LEFT Crossings Remaining 10 Children on field: 10
+Child 7 entering the field traveling: RIGHT->LEFT Crossings Remaining 9 Children on field: 11
+Child 32 entering the field traveling: RIGHT->LEFT Crossings Remaining 10 Children on field: 12
+Child 33 entering the field traveling: RIGHT->LEFT Crossings Remaining 10 Children on field: 13
+Child 26 entering the field traveling: RIGHT->LEFT Crossings Remaining 10 Children on field: 14
+Child 35 entering the field traveling: RIGHT->LEFT Crossings Remaining 10 Children on field: 15
+Child 20 entering the field traveling: RIGHT->LEFT Crossings Remaining 10 Children on field: 16
+Child 30 entering the field traveling: RIGHT->LEFT Crossings Remaining 10 Children on field: 17
+Child 34 entering the field traveling: RIGHT->LEFT Crossings Remaining 10 Children on field: 18
+Child 39 entering the field traveling: RIGHT->LEFT Crossings Remaining 10 Children on field: 19
+Child 25 entering the field traveling: RIGHT->LEFT Crossings Remaining 10 Children on field: 20
+Child 35 exiting the field traveling: RIGHT->LEFT Children on Field: 19
+Child 23 entering the field traveling: RIGHT->LEFT Crossings Remaining 10 Children on field: 20
+Child 37 entering the field traveling: RIGHT->LEFT Crossings Remaining 10 Children on field: 21
+Child 32 exiting the field traveling: RIGHT->LEFT Children on Field: 20
+Child 24 entering the field traveling: RIGHT->LEFT Crossings Remaining 10 Children on field: 21
+Child 26 exiting the field traveling: RIGHT->LEFT Children on Field: 20
+Child 30 exiting the field traveling: RIGHT->LEFT Children on Field: 19
+Child 34 exiting the field traveling: RIGHT->LEFT Children on Field: 18
+Child 39 exiting the field traveling: RIGHT->LEFT Children on Field: 17
+Child 33 exiting the field traveling: RIGHT->LEFT Children on Field: 16
+Child 36 entering the field traveling: RIGHT->LEFT Crossings Remaining 10 Children on field: 17
+Child 14 entering the field traveling: RIGHT->LEFT Crossings Remaining 9 Children on field: 18
+Child 20 exiting the field traveling: RIGHT->LEFT Children on Field: 17
+Child 16 entering the field traveling: RIGHT->LEFT Crossings Remaining 9 Children on field: 18
+Child 13 entering the field traveling: RIGHT->LEFT Crossings Remaining 9 Children on field: 19
+Child 25 exiting the field traveling: RIGHT->LEFT Children on Field: 18
+Child 6 entering the field traveling: RIGHT->LEFT Crossings Remaining 9 Children on field: 19
+Child 24 exiting the field traveling: RIGHT->LEFT Children on Field: 18
+Child 2 entering the field traveling: RIGHT->LEFT Crossings Remaining 9 Children on field: 19
+Child 4 entering the field traveling: RIGHT->LEFT Crossings Remaining 9 Children on field: 20
+Child 10 entering the field traveling: RIGHT->LEFT Crossings Remaining 9 Children on field: 21
+Child 23 exiting the field traveling: RIGHT->LEFT Children on Field: 20
+Child 37 exiting the field traveling: RIGHT->LEFT Children on Field: 19
+Child 12 entering the field traveling: RIGHT->LEFT Crossings Remaining 9 Children on field: 20
+Child 5 entering the field traveling: RIGHT->LEFT Crossings Remaining 9 Children on field: 21
+Child 8 entering the field traveling: RIGHT->LEFT Crossings Remaining 9 Children on field: 22
+Child 13 exiting the field traveling: RIGHT->LEFT Children on Field: 21
+Child 14 exiting the field traveling: RIGHT->LEFT Children on Field: 20
+Child 9 entering the field traveling: RIGHT->LEFT Crossings Remaining 9 Children on field: 21
+Child 6 exiting the field traveling: RIGHT->LEFT Children on Field: 20
+Child 4 exiting the field traveling: RIGHT->LEFT Children on Field: 19
+Child 19 entering the field traveling: RIGHT->LEFT Crossings Remaining 9 Children on field: 20
+Child 12 exiting the field traveling: RIGHT->LEFT Children on Field: 19
+Child 1 entering the field traveling: RIGHT->LEFT Crossings Remaining 9 Children on field: 20
+Teacher indicating unsafe to run
+Child 5 exiting the field traveling: RIGHT->LEFT Children on Field: 19
+Child 15 exiting the field traveling: RIGHT->LEFT Children on Field: 18
+Child 29 exiting the field traveling: RIGHT->LEFT Children on Field: 17
+Child 31 exiting the field traveling: RIGHT->LEFT Children on Field: 16
+Child 2 exiting the field traveling: RIGHT->LEFT Children on Field: 15
+Child 19 exiting the field traveling: RIGHT->LEFT Children on Field: 14
+Child 38 exiting the field traveling: RIGHT->LEFT Children on Field: 13
+Child 0 exiting the field traveling: RIGHT->LEFT Children on Field: 12
+Child 28 exiting the field traveling: RIGHT->LEFT Children on Field: 11
+Child 21 exiting the field traveling: RIGHT->LEFT Children on Field: 10
+Child 22 exiting the field traveling: RIGHT->LEFT Children on Field: 9
+Child 7 exiting the field traveling: RIGHT->LEFT Children on Field: 8
+Child 36 exiting the field traveling: RIGHT->LEFT Children on Field: 7
+Child 16 exiting the field traveling: RIGHT->LEFT Children on Field: 6
+Child 10 exiting the field traveling: RIGHT->LEFT Children on Field: 5
+Child 1 exiting the field traveling: RIGHT->LEFT Children on Field: 4
+Child 27 exiting the field traveling: RIGHT->LEFT Children on Field: 3
+Child 8 exiting the field traveling: RIGHT->LEFT Children on Field: 2
+Child 9 exiting the field traveling: RIGHT->LEFT Children on Field: 1
+Child 11 exiting the field traveling: RIGHT->LEFT Children on Field: 0
+Teacher sees field is clear
+Teacher indicating safe to run LEFT->RIGHT
+Child 31 entering the field traveling: LEFT->RIGHT Crossings Remaining 9 Children on field: 1
+Child 27 entering the field traveling: LEFT->RIGHT Crossings Remaining 9 Children on field: 2
+Child 2 entering the field traveling: LEFT->RIGHT Crossings Remaining 8 Children on field: 3
+Child 35 entering the field traveling: LEFT->RIGHT Crossings Remaining 9 Children on field: 4
+Child 32 entering the field traveling: LEFT->RIGHT Crossings Remaining 9 Children on field: 5
+Child 25 entering the field traveling: LEFT->RIGHT Crossings Remaining 9 Children on field: 6
+Child 24 entering the field traveling: LEFT->RIGHT Crossings Remaining 9 Children on field: 7
+Child 14 entering the field traveling: LEFT->RIGHT Crossings Remaining 8 Children on field: 8
+Child 23 entering the field traveling: LEFT->RIGHT Crossings Remaining 9 Children on field: 9
+Child 39 entering the field traveling: LEFT->RIGHT Crossings Remaining 9 Children on field: 10
+Child 30 entering the field traveling: LEFT->RIGHT Crossings Remaining 9 Children on field: 11
+Teacher indicating unsafe to run
+Child 31 exiting the field traveling: LEFT->RIGHT Children on Field: 10
+Child 23 exiting the field traveling: LEFT->RIGHT Children on Field: 9
+Child 2 exiting the field traveling: LEFT->RIGHT Children on Field: 8
+Child 30 exiting the field traveling: LEFT->RIGHT Children on Field: 7
+Child 25 exiting the field traveling: LEFT->RIGHT Children on Field: 6
+Child 35 exiting the field traveling: LEFT->RIGHT Children on Field: 5
+Child 14 exiting the field traveling: LEFT->RIGHT Children on Field: 4
+Child 39 exiting the field traveling: LEFT->RIGHT Children on Field: 3
+Child 24 exiting the field traveling: LEFT->RIGHT Children on Field: 2
+Child 32 exiting the field traveling: LEFT->RIGHT Children on Field: 1
+Child 27 exiting the field traveling: LEFT->RIGHT Children on Field: 0
+Teacher sees field is clear
+Teacher indicating safe to run RIGHT->LEFT
+Child 2 entering the field traveling: RIGHT->LEFT Crossings Remaining 7 Children on field: 1
+Child 32 entering the field traveling: RIGHT->LEFT Crossings Remaining 8 Children on field: 2
+Child 39 entering the field traveling: RIGHT->LEFT Crossings Remaining 8 Children on field: 3
+Child 30 entering the field traveling: RIGHT->LEFT Crossings Remaining 8 Children on field: 4
+Child 24 entering the field traveling: RIGHT->LEFT Crossings Remaining 8 Children on field: 5
+Child 17 entering the field traveling: RIGHT->LEFT Crossings Remaining 9 Children on field: 6
+Child 25 entering the field traveling: RIGHT->LEFT Crossings Remaining 8 Children on field: 7
+Child 18 entering the field traveling: RIGHT->LEFT Crossings Remaining 9 Children on field: 8
+Child 23 entering the field traveling: RIGHT->LEFT Crossings Remaining 8 Children on field: 9
+Child 27 entering the field traveling: RIGHT->LEFT Crossings Remaining 8 Children on field: 10
+Child 14 entering the field traveling: RIGHT->LEFT Crossings Remaining 7 Children on field: 11
+Child 3 entering the field traveling: RIGHT->LEFT Crossings Remaining 9 Children on field: 12
+Child 31 entering the field traveling: RIGHT->LEFT Crossings Remaining 8 Children on field: 13
+Child 32 exiting the field traveling: RIGHT->LEFT Children on Field: 12
+Child 25 exiting the field traveling: RIGHT->LEFT Children on Field: 11
+Child 23 exiting the field traveling: RIGHT->LEFT Children on Field: 10
+Teacher indicating unsafe to run
+Child 18 exiting the field traveling: RIGHT->LEFT Children on Field: 9
+Child 3 exiting the field traveling: RIGHT->LEFT Children on Field: 8
+Child 24 exiting the field traveling: RIGHT->LEFT Children on Field: 7
+Child 31 exiting the field traveling: RIGHT->LEFT Children on Field: 6
+Child 17 exiting the field traveling: RIGHT->LEFT Children on Field: 5
+Child 27 exiting the field traveling: RIGHT->LEFT Children on Field: 4
+Child 14 exiting the field traveling: RIGHT->LEFT Children on Field: 3
+Child 39 exiting the field traveling: RIGHT->LEFT Children on Field: 2
+Child 30 exiting the field traveling: RIGHT->LEFT Children on Field: 1
+Child 2 exiting the field traveling: RIGHT->LEFT Children on Field: 0
+Teacher sees field is clear
+Teacher indicating safe to run LEFT->RIGHT
+Child 24 entering the field traveling: LEFT->RIGHT Crossings Remaining 7 Children on field: 1
+Child 13 entering the field traveling: LEFT->RIGHT Crossings Remaining 8 Children on field: 2
+Child 37 entering the field traveling: LEFT->RIGHT Crossings Remaining 9 Children on field: 3
+Child 18 entering the field traveling: LEFT->RIGHT Crossings Remaining 8 Children on field: 4
+Child 23 entering the field traveling: LEFT->RIGHT Crossings Remaining 7 Children on field: 5
+Child 38 entering the field traveling: LEFT->RIGHT Crossings Remaining 9 Children on field: 6
+Child 30 entering the field traveling: LEFT->RIGHT Crossings Remaining 7 Children on field: 7
+Child 39 entering the field traveling: LEFT->RIGHT Crossings Remaining 7 Children on field: 8
+Child 4 entering the field traveling: LEFT->RIGHT Crossings Remaining 8 Children on field: 9
+Child 34 entering the field traveling: LEFT->RIGHT Crossings Remaining 9 Children on field: 10
+Child 0 entering the field traveling: LEFT->RIGHT Crossings Remaining 8 Children on field: 11
+Child 22 entering the field traveling: LEFT->RIGHT Crossings Remaining 9 Children on field: 12
+Child 9 entering the field traveling: LEFT->RIGHT Crossings Remaining 8 Children on field: 13
+Child 31 entering the field traveling: LEFT->RIGHT Crossings Remaining 7 Children on field: 14
+Child 27 entering the field traveling: LEFT->RIGHT Crossings Remaining 7 Children on field: 15
+Child 33 entering the field traveling: LEFT->RIGHT Crossings Remaining 9 Children on field: 16
+Child 7 entering the field traveling: LEFT->RIGHT Crossings Remaining 8 Children on field: 17
+Child 11 entering the field traveling: LEFT->RIGHT Crossings Remaining 8 Children on field: 18
+Child 20 entering the field traveling: LEFT->RIGHT Crossings Remaining 9 Children on field: 19
+Child 26 entering the field traveling: LEFT->RIGHT Crossings Remaining 9 Children on field: 20
+Child 14 entering the field traveling: LEFT->RIGHT Crossings Remaining 6 Children on field: 21
+Child 24 exiting the field traveling: LEFT->RIGHT Children on Field: 20
+Child 7 exiting the field traveling: LEFT->RIGHT Children on Field: 19
+Child 26 exiting the field traveling: LEFT->RIGHT Children on Field: 18
+Child 20 exiting the field traveling: LEFT->RIGHT Children on Field: 17
+Child 0 exiting the field traveling: LEFT->RIGHT Children on Field: 16
+Child 1 entering the field traveling: LEFT->RIGHT Crossings Remaining 8 Children on field: 17
+Child 31 exiting the field traveling: LEFT->RIGHT Children on Field: 16
+Child 14 exiting the field traveling: LEFT->RIGHT Children on Field: 15
+Child 34 exiting the field traveling: LEFT->RIGHT Children on Field: 14
+Child 2 entering the field traveling: LEFT->RIGHT Crossings Remaining 6 Children on field: 15
+Child 5 entering the field traveling: LEFT->RIGHT Crossings Remaining 8 Children on field: 16
+Child 12 entering the field traveling: LEFT->RIGHT Crossings Remaining 8 Children on field: 17
+Child 29 entering the field traveling: LEFT->RIGHT Crossings Remaining 9 Children on field: 18
+Child 10 entering the field traveling: LEFT->RIGHT Crossings Remaining 8 Children on field: 19
+Child 6 entering the field traveling: LEFT->RIGHT Crossings Remaining 8 Children on field: 20
+Child 25 entering the field traveling: LEFT->RIGHT Crossings Remaining 7 Children on field: 21
+Child 32 entering the field traveling: LEFT->RIGHT Crossings Remaining 7 Children on field: 22
+Child 3 entering the field traveling: LEFT->RIGHT Crossings Remaining 8 Children on field: 23
+Child 12 exiting the field traveling: LEFT->RIGHT Children on Field: 22
+Child 10 exiting the field traveling: LEFT->RIGHT Children on Field: 21
+Child 32 exiting the field traveling: LEFT->RIGHT Children on Field: 20
+Child 29 exiting the field traveling: LEFT->RIGHT Children on Field: 19
+Child 6 exiting the field traveling: LEFT->RIGHT Children on Field: 18
+Child 36 entering the field traveling: LEFT->RIGHT Crossings Remaining 9 Children on field: 19
+Child 3 exiting the field traveling: LEFT->RIGHT Children on Field: 18
+Child 17 entering the field traveling: LEFT->RIGHT Crossings Remaining 8 Children on field: 19
+Teacher indicating unsafe to run
+Child 18 exiting the field traveling: LEFT->RIGHT Children on Field: 18
+Child 38 exiting the field traveling: LEFT->RIGHT Children on Field: 17
+Child 17 exiting the field traveling: LEFT->RIGHT Children on Field: 16
+Child 11 exiting the field traveling: LEFT->RIGHT Children on Field: 15
+Child 36 exiting the field traveling: LEFT->RIGHT Children on Field: 14
+Child 23 exiting the field traveling: LEFT->RIGHT Children on Field: 13
+Child 9 exiting the field traveling: LEFT->RIGHT Children on Field: 12
+Child 39 exiting the field traveling: LEFT->RIGHT Children on Field: 11
+Child 37 exiting the field traveling: LEFT->RIGHT Children on Field: 10
+Child 4 exiting the field traveling: LEFT->RIGHT Children on Field: 9
+Child 27 exiting the field traveling: LEFT->RIGHT Children on Field: 8
+Child 13 exiting the field traveling: LEFT->RIGHT Children on Field: 7
+Child 30 exiting the field traveling: LEFT->RIGHT Children on Field: 6
+Child 22 exiting the field traveling: LEFT->RIGHT Children on Field: 5
+Child 33 exiting the field traveling: LEFT->RIGHT Children on Field: 4
+Child 2 exiting the field traveling: LEFT->RIGHT Children on Field: 3
+Child 1 exiting the field traveling: LEFT->RIGHT Children on Field: 2
+Child 5 exiting the field traveling: LEFT->RIGHT Children on Field: 1
+Child 25 exiting the field traveling: LEFT->RIGHT Children on Field: 0
+Teacher sees field is clear
+Teacher indicating safe to run RIGHT->LEFT
+Child 2 entering the field traveling: RIGHT->LEFT Crossings Remaining 5 Children on field: 1
+Child 35 entering the field traveling: RIGHT->LEFT Crossings Remaining 8 Children on field: 2
+Child 12 entering the field traveling: RIGHT->LEFT Crossings Remaining 7 Children on field: 3
+Child 10 entering the field traveling: RIGHT->LEFT Crossings Remaining 7 Children on field: 4
+Child 6 entering the field traveling: RIGHT->LEFT Crossings Remaining 7 Children on field: 5
+Teacher indicating unsafe to run
+Child 2 exiting the field traveling: RIGHT->LEFT Children on Field: 4
+Child 35 exiting the field traveling: RIGHT->LEFT Children on Field: 3
+Child 12 exiting the field traveling: RIGHT->LEFT Children on Field: 2
+Child 6 exiting the field traveling: RIGHT->LEFT Children on Field: 1
+Child 10 exiting the field traveling: RIGHT->LEFT Children on Field: 0
+Teacher sees field is clear
+Teacher indicating safe to run LEFT->RIGHT
+Child 19 entering the field traveling: LEFT->RIGHT Crossings Remaining 8 Children on field: 1
+Child 12 entering the field traveling: LEFT->RIGHT Crossings Remaining 6 Children on field: 2
+Child 15 entering the field traveling: LEFT->RIGHT Crossings Remaining 8 Children on field: 3
+Child 19 exiting the field traveling: LEFT->RIGHT Children on Field: 2
+Child 12 exiting the field traveling: LEFT->RIGHT Children on Field: 1
+Teacher indicating unsafe to run
+Child 15 exiting the field traveling: LEFT->RIGHT Children on Field: 0
+Teacher sees field is clear
+Teacher indicating safe to run RIGHT->LEFT
+Child 22 entering the field traveling: RIGHT->LEFT Crossings Remaining 8 Children on field: 1
+Child 0 entering the field traveling: RIGHT->LEFT Crossings Remaining 7 Children on field: 2
+Child 29 entering the field traveling: RIGHT->LEFT Crossings Remaining 8 Children on field: 3
+Teacher indicating unsafe to run
+Child 22 exiting the field traveling: RIGHT->LEFT Children on Field: 2
+Child 0 exiting the field traveling: RIGHT->LEFT Children on Field: 1
+Child 29 exiting the field traveling: RIGHT->LEFT Children on Field: 0
+Teacher sees field is clear
+Teacher indicating safe to run LEFT->RIGHT
+Child 0 entering the field traveling: LEFT->RIGHT Crossings Remaining 6 Children on field: 1
+Child 22 entering the field traveling: LEFT->RIGHT Crossings Remaining 7 Children on field: 2
+Child 2 entering the field traveling: LEFT->RIGHT Crossings Remaining 4 Children on field: 3
+Child 35 entering the field traveling: LEFT->RIGHT Crossings Remaining 7 Children on field: 4
+Child 28 entering the field traveling: LEFT->RIGHT Crossings Remaining 9 Children on field: 5
+Child 16 entering the field traveling: LEFT->RIGHT Crossings Remaining 8 Children on field: 6
+Child 6 entering the field traveling: LEFT->RIGHT Crossings Remaining 6 Children on field: 7
+Child 8 entering the field traveling: LEFT->RIGHT Crossings Remaining 8 Children on field: 8
+Child 10 entering the field traveling: LEFT->RIGHT Crossings Remaining 6 Children on field: 9
+Teacher indicating unsafe to run
+Child 0 exiting the field traveling: LEFT->RIGHT Children on Field: 8
+Child 35 exiting the field traveling: LEFT->RIGHT Children on Field: 7
+Child 8 exiting the field traveling: LEFT->RIGHT Children on Field: 6
+Child 22 exiting the field traveling: LEFT->RIGHT Children on Field: 5
+Child 2 exiting the field traveling: LEFT->RIGHT Children on Field: 4
+Child 28 exiting the field traveling: LEFT->RIGHT Children on Field: 3
+Child 16 exiting the field traveling: LEFT->RIGHT Children on Field: 2
+Child 10 exiting the field traveling: LEFT->RIGHT Children on Field: 1
+Child 6 exiting the field traveling: LEFT->RIGHT Children on Field: 0
+Teacher sees field is clear
+Teacher indicating safe to run RIGHT->LEFT
+Child 18 entering the field traveling: RIGHT->LEFT Crossings Remaining 7 Children on field: 1
+Child 22 entering the field traveling: RIGHT->LEFT Crossings Remaining 6 Children on field: 2
+Child 0 entering the field traveling: RIGHT->LEFT Crossings Remaining 5 Children on field: 3
+Child 8 entering the field traveling: RIGHT->LEFT Crossings Remaining 7 Children on field: 4
+Child 16 entering the field traveling: RIGHT->LEFT Crossings Remaining 7 Children on field: 5
+Child 2 entering the field traveling: RIGHT->LEFT Crossings Remaining 3 Children on field: 6
+Child 35 entering the field traveling: RIGHT->LEFT Crossings Remaining 6 Children on field: 7
+Child 28 entering the field traveling: RIGHT->LEFT Crossings Remaining 8 Children on field: 8
+Child 10 entering the field traveling: RIGHT->LEFT Crossings Remaining 5 Children on field: 9
+Child 33 entering the field traveling: RIGHT->LEFT Crossings Remaining 8 Children on field: 10
+Child 6 entering the field traveling: RIGHT->LEFT Crossings Remaining 5 Children on field: 11
+Teacher indicating unsafe to run
+Child 0 exiting the field traveling: RIGHT->LEFT Children on Field: 10
+Child 8 exiting the field traveling: RIGHT->LEFT Children on Field: 9
+Child 22 exiting the field traveling: RIGHT->LEFT Children on Field: 8
+Child 33 exiting the field traveling: RIGHT->LEFT Children on Field: 7
+Child 16 exiting the field traveling: RIGHT->LEFT Children on Field: 6
+Child 18 exiting the field traveling: RIGHT->LEFT Children on Field: 5
+Child 10 exiting the field traveling: RIGHT->LEFT Children on Field: 4
+Child 2 exiting the field traveling: RIGHT->LEFT Children on Field: 3
+Child 35 exiting the field traveling: RIGHT->LEFT Children on Field: 2
+Child 6 exiting the field traveling: RIGHT->LEFT Children on Field: 1
+Child 28 exiting the field traveling: RIGHT->LEFT Children on Field: 0
+Teacher sees field is clear
+Teacher indicating safe to run LEFT->RIGHT
+Child 18 entering the field traveling: LEFT->RIGHT Crossings Remaining 6 Children on field: 1
+Child 10 entering the field traveling: LEFT->RIGHT Crossings Remaining 4 Children on field: 2
+Child 8 entering the field traveling: LEFT->RIGHT Crossings Remaining 6 Children on field: 3
+Child 33 entering the field traveling: LEFT->RIGHT Crossings Remaining 7 Children on field: 4
+Child 0 entering the field traveling: LEFT->RIGHT Crossings Remaining 4 Children on field: 5
+Child 6 entering the field traveling: LEFT->RIGHT Crossings Remaining 4 Children on field: 6
+Child 21 entering the field traveling: LEFT->RIGHT Crossings Remaining 9 Children on field: 7
+Child 2 entering the field traveling: LEFT->RIGHT Crossings Remaining 2 Children on field: 8
+Child 16 entering the field traveling: LEFT->RIGHT Crossings Remaining 6 Children on field: 9
+Teacher indicating unsafe to run
+Child 10 exiting the field traveling: LEFT->RIGHT Children on Field: 8
+Child 8 exiting the field traveling: LEFT->RIGHT Children on Field: 7
+Child 18 exiting the field traveling: LEFT->RIGHT Children on Field: 6
+Child 6 exiting the field traveling: LEFT->RIGHT Children on Field: 5
+Child 33 exiting the field traveling: LEFT->RIGHT Children on Field: 4
+Child 0 exiting the field traveling: LEFT->RIGHT Children on Field: 3
+Child 16 exiting the field traveling: LEFT->RIGHT Children on Field: 2
+Child 2 exiting the field traveling: LEFT->RIGHT Children on Field: 1
+Child 21 exiting the field traveling: LEFT->RIGHT Children on Field: 0
+Teacher sees field is clear
+Teacher indicating safe to run RIGHT->LEFT
+Child 10 entering the field traveling: RIGHT->LEFT Crossings Remaining 3 Children on field: 1
+Child 2 entering the field traveling: RIGHT->LEFT Crossings Remaining 1 Children on field: 2
+Child 0 entering the field traveling: RIGHT->LEFT Crossings Remaining 3 Children on field: 3
+Child 26 entering the field traveling: RIGHT->LEFT Crossings Remaining 8 Children on field: 4
+Child 31 entering the field traveling: RIGHT->LEFT Crossings Remaining 6 Children on field: 5
+Child 3 entering the field traveling: RIGHT->LEFT Crossings Remaining 7 Children on field: 6
+Child 21 entering the field traveling: RIGHT->LEFT Crossings Remaining 8 Children on field: 7
+Child 32 entering the field traveling: RIGHT->LEFT Crossings Remaining 6 Children on field: 8
+Teacher indicating unsafe to run
+Child 2 exiting the field traveling: RIGHT->LEFT Children on Field: 7
+Child 2 has finished all crossings
+Child 10 exiting the field traveling: RIGHT->LEFT Children on Field: 6
+Child 31 exiting the field traveling: RIGHT->LEFT Children on Field: 5
+Child 26 exiting the field traveling: RIGHT->LEFT Children on Field: 4
+Child 0 exiting the field traveling: RIGHT->LEFT Children on Field: 3
+Child 3 exiting the field traveling: RIGHT->LEFT Children on Field: 2
+Child 21 exiting the field traveling: RIGHT->LEFT Children on Field: 1
+Child 32 exiting the field traveling: RIGHT->LEFT Children on Field: 0
+Teacher sees field is clear
+Teacher indicating safe to run LEFT->RIGHT
+Child 22 entering the field traveling: LEFT->RIGHT Crossings Remaining 5 Children on field: 1
+Child 35 entering the field traveling: LEFT->RIGHT Crossings Remaining 5 Children on field: 2
+Child 29 entering the field traveling: LEFT->RIGHT Crossings Remaining 7 Children on field: 3
+Child 31 entering the field traveling: LEFT->RIGHT Crossings Remaining 5 Children on field: 4
+Child 32 entering the field traveling: LEFT->RIGHT Crossings Remaining 5 Children on field: 5
+Child 28 entering the field traveling: LEFT->RIGHT Crossings Remaining 7 Children on field: 6
+Child 26 entering the field traveling: LEFT->RIGHT Crossings Remaining 7 Children on field: 7
+Teacher indicating unsafe to run
+Child 35 exiting the field traveling: LEFT->RIGHT Children on Field: 6
+Child 29 exiting the field traveling: LEFT->RIGHT Children on Field: 5
+Child 22 exiting the field traveling: LEFT->RIGHT Children on Field: 4
+Child 32 exiting the field traveling: LEFT->RIGHT Children on Field: 3
+Child 31 exiting the field traveling: LEFT->RIGHT Children on Field: 2
+Child 26 exiting the field traveling: LEFT->RIGHT Children on Field: 1
+Child 28 exiting the field traveling: LEFT->RIGHT Children on Field: 0
+Teacher sees field is clear
+Teacher indicating safe to run RIGHT->LEFT
+Child 27 entering the field traveling: RIGHT->LEFT Crossings Remaining 6 Children on field: 1
+Child 32 entering the field traveling: RIGHT->LEFT Crossings Remaining 4 Children on field: 2
+Child 35 entering the field traveling: RIGHT->LEFT Crossings Remaining 4 Children on field: 3
+Child 11 entering the field traveling: RIGHT->LEFT Crossings Remaining 7 Children on field: 4
+Child 26 entering the field traveling: RIGHT->LEFT Crossings Remaining 6 Children on field: 5
+Child 29 entering the field traveling: RIGHT->LEFT Crossings Remaining 6 Children on field: 6
+Child 1 entering the field traveling: RIGHT->LEFT Crossings Remaining 7 Children on field: 7
+Child 23 entering the field traveling: RIGHT->LEFT Crossings Remaining 6 Children on field: 8
+Child 5 entering the field traveling: RIGHT->LEFT Crossings Remaining 7 Children on field: 9
+Child 22 entering the field traveling: RIGHT->LEFT Crossings Remaining 4 Children on field: 10
+Child 31 entering the field traveling: RIGHT->LEFT Crossings Remaining 4 Children on field: 11
+Child 4 entering the field traveling: RIGHT->LEFT Crossings Remaining 7 Children on field: 12
+Child 15 entering the field traveling: RIGHT->LEFT Crossings Remaining 7 Children on field: 13
+Child 36 entering the field traveling: RIGHT->LEFT Crossings Remaining 8 Children on field: 14
+Child 11 exiting the field traveling: RIGHT->LEFT Children on Field: 13
+Child 27 exiting the field traveling: RIGHT->LEFT Children on Field: 12
+Child 32 exiting the field traveling: RIGHT->LEFT Children on Field: 11
+Teacher indicating unsafe to run
+Child 26 exiting the field traveling: RIGHT->LEFT Children on Field: 10
+Child 23 exiting the field traveling: RIGHT->LEFT Children on Field: 9
+Child 4 exiting the field traveling: RIGHT->LEFT Children on Field: 8
+Child 35 exiting the field traveling: RIGHT->LEFT Children on Field: 7
+Child 5 exiting the field traveling: RIGHT->LEFT Children on Field: 6
+Child 31 exiting the field traveling: RIGHT->LEFT Children on Field: 5
+Child 29 exiting the field traveling: RIGHT->LEFT Children on Field: 4
+Child 22 exiting the field traveling: RIGHT->LEFT Children on Field: 3
+Child 1 exiting the field traveling: RIGHT->LEFT Children on Field: 2
+Child 36 exiting the field traveling: RIGHT->LEFT Children on Field: 1
+Child 15 exiting the field traveling: RIGHT->LEFT Children on Field: 0
+Teacher sees field is clear
+Teacher indicating safe to run LEFT->RIGHT
+Child 11 entering the field traveling: LEFT->RIGHT Crossings Remaining 6 Children on field: 1
+Child 26 entering the field traveling: LEFT->RIGHT Crossings Remaining 5 Children on field: 2
+Child 23 entering the field traveling: LEFT->RIGHT Crossings Remaining 5 Children on field: 3
+Child 5 entering the field traveling: LEFT->RIGHT Crossings Remaining 6 Children on field: 4
+Teacher indicating unsafe to run
+Child 5 exiting the field traveling: LEFT->RIGHT Children on Field: 3
+Child 11 exiting the field traveling: LEFT->RIGHT Children on Field: 2
+Child 26 exiting the field traveling: LEFT->RIGHT Children on Field: 1
+Child 23 exiting the field traveling: LEFT->RIGHT Children on Field: 0
+Teacher sees field is clear
+Teacher indicating safe to run RIGHT->LEFT
+Child 24 entering the field traveling: RIGHT->LEFT Crossings Remaining 6 Children on field: 1
+Child 11 entering the field traveling: RIGHT->LEFT Crossings Remaining 5 Children on field: 2
+Child 26 entering the field traveling: RIGHT->LEFT Crossings Remaining 4 Children on field: 3
+Child 13 entering the field traveling: RIGHT->LEFT Crossings Remaining 7 Children on field: 4
+Child 9 entering the field traveling: RIGHT->LEFT Crossings Remaining 7 Children on field: 5
+Child 37 entering the field traveling: RIGHT->LEFT Crossings Remaining 8 Children on field: 6
+Child 18 entering the field traveling: RIGHT->LEFT Crossings Remaining 5 Children on field: 7
+Child 33 entering the field traveling: RIGHT->LEFT Crossings Remaining 6 Children on field: 8
+Child 30 entering the field traveling: RIGHT->LEFT Crossings Remaining 6 Children on field: 9
+Child 28 entering the field traveling: RIGHT->LEFT Crossings Remaining 6 Children on field: 10
+Child 34 entering the field traveling: RIGHT->LEFT Crossings Remaining 8 Children on field: 11
+Child 20 entering the field traveling: RIGHT->LEFT Crossings Remaining 8 Children on field: 12
+Child 19 entering the field traveling: RIGHT->LEFT Crossings Remaining 7 Children on field: 13
+Child 39 entering the field traveling: RIGHT->LEFT Crossings Remaining 6 Children on field: 14
+Child 8 entering the field traveling: RIGHT->LEFT Crossings Remaining 5 Children on field: 15
+Child 18 exiting the field traveling: RIGHT->LEFT Children on Field: 14
+Child 6 entering the field traveling: RIGHT->LEFT Crossings Remaining 3 Children on field: 15
+Child 34 exiting the field traveling: RIGHT->LEFT Children on Field: 14
+Child 16 entering the field traveling: RIGHT->LEFT Crossings Remaining 5 Children on field: 15
+Child 33 exiting the field traveling: RIGHT->LEFT Children on Field: 14
+Child 30 exiting the field traveling: RIGHT->LEFT Children on Field: 13
+Child 20 exiting the field traveling: RIGHT->LEFT Children on Field: 12
+Child 28 exiting the field traveling: RIGHT->LEFT Children on Field: 11
+Child 19 exiting the field traveling: RIGHT->LEFT Children on Field: 10
+Child 38 entering the field traveling: RIGHT->LEFT Crossings Remaining 8 Children on field: 11
+Child 14 entering the field traveling: RIGHT->LEFT Crossings Remaining 5 Children on field: 12
+Child 8 exiting the field traveling: RIGHT->LEFT Children on Field: 11
+Child 39 exiting the field traveling: RIGHT->LEFT Children on Field: 10
+Child 12 entering the field traveling: RIGHT->LEFT Crossings Remaining 5 Children on field: 11
+Child 7 entering the field traveling: RIGHT->LEFT Crossings Remaining 7 Children on field: 12
+Child 16 exiting the field traveling: RIGHT->LEFT Children on Field: 11
+Child 5 entering the field traveling: RIGHT->LEFT Crossings Remaining 5 Children on field: 12
+Child 23 entering the field traveling: RIGHT->LEFT Crossings Remaining 4 Children on field: 13
+Child 25 entering the field traveling: RIGHT->LEFT Crossings Remaining 6 Children on field: 14
+Teacher indicating unsafe to run
+Child 13 exiting the field traveling: RIGHT->LEFT Children on Field: 13
+Child 9 exiting the field traveling: RIGHT->LEFT Children on Field: 12
+Child 24 exiting the field traveling: RIGHT->LEFT Children on Field: 11
+Child 7 exiting the field traveling: RIGHT->LEFT Children on Field: 10
+Child 23 exiting the field traveling: RIGHT->LEFT Children on Field: 9
+Child 37 exiting the field traveling: RIGHT->LEFT Children on Field: 8
+Child 38 exiting the field traveling: RIGHT->LEFT Children on Field: 7
+Child 11 exiting the field traveling: RIGHT->LEFT Children on Field: 6
+Child 12 exiting the field traveling: RIGHT->LEFT Children on Field: 5
+Child 26 exiting the field traveling: RIGHT->LEFT Children on Field: 4
+Child 6 exiting the field traveling: RIGHT->LEFT Children on Field: 3
+Child 5 exiting the field traveling: RIGHT->LEFT Children on Field: 2
+Child 14 exiting the field traveling: RIGHT->LEFT Children on Field: 1
+Child 25 exiting the field traveling: RIGHT->LEFT Children on Field: 0
+Teacher sees field is clear
+Teacher indicating safe to run LEFT->RIGHT
+Child 38 entering the field traveling: LEFT->RIGHT Crossings Remaining 7 Children on field: 1
+Child 37 entering the field traveling: LEFT->RIGHT Crossings Remaining 7 Children on field: 2
+Child 6 entering the field traveling: LEFT->RIGHT Crossings Remaining 2 Children on field: 3
+Child 23 entering the field traveling: LEFT->RIGHT Crossings Remaining 3 Children on field: 4
+Child 24 entering the field traveling: LEFT->RIGHT Crossings Remaining 5 Children on field: 5
+Child 12 entering the field traveling: LEFT->RIGHT Crossings Remaining 4 Children on field: 6
+Child 5 entering the field traveling: LEFT->RIGHT Crossings Remaining 4 Children on field: 7
+Child 11 entering the field traveling: LEFT->RIGHT Crossings Remaining 4 Children on field: 8
+Child 10 entering the field traveling: LEFT->RIGHT Crossings Remaining 2 Children on field: 9
+Child 25 entering the field traveling: LEFT->RIGHT Crossings Remaining 5 Children on field: 10
+Child 29 entering the field traveling: LEFT->RIGHT Crossings Remaining 5 Children on field: 11
+Child 21 entering the field traveling: LEFT->RIGHT Crossings Remaining 7 Children on field: 12
+Child 4 entering the field traveling: LEFT->RIGHT Crossings Remaining 6 Children on field: 13
+Child 22 entering the field traveling: LEFT->RIGHT Crossings Remaining 3 Children on field: 14
+Child 11 exiting the field traveling: LEFT->RIGHT Children on Field: 13
+Child 25 exiting the field traveling: LEFT->RIGHT Children on Field: 12
+Child 21 exiting the field traveling: LEFT->RIGHT Children on Field: 11
+Child 31 entering the field traveling: LEFT->RIGHT Crossings Remaining 3 Children on field: 12
+Child 4 exiting the field traveling: LEFT->RIGHT Children on Field: 11
+Child 29 exiting the field traveling: LEFT->RIGHT Children on Field: 10
+Child 10 exiting the field traveling: LEFT->RIGHT Children on Field: 9
+Child 36 entering the field traveling: LEFT->RIGHT Crossings Remaining 7 Children on field: 10
+Child 15 entering the field traveling: LEFT->RIGHT Crossings Remaining 6 Children on field: 11
+Child 22 exiting the field traveling: LEFT->RIGHT Children on Field: 10
+Child 3 entering the field traveling: LEFT->RIGHT Crossings Remaining 6 Children on field: 11
+Child 36 exiting the field traveling: LEFT->RIGHT Children on Field: 10
+Child 0 entering the field traveling: LEFT->RIGHT Crossings Remaining 2 Children on field: 11
+Child 32 entering the field traveling: LEFT->RIGHT Crossings Remaining 3 Children on field: 12
+Child 15 exiting the field traveling: LEFT->RIGHT Children on Field: 11
+Child 27 entering the field traveling: LEFT->RIGHT Crossings Remaining 5 Children on field: 12
+Child 34 entering the field traveling: LEFT->RIGHT Crossings Remaining 7 Children on field: 13
+Child 18 entering the field traveling: LEFT->RIGHT Crossings Remaining 4 Children on field: 14
+Child 20 entering the field traveling: LEFT->RIGHT Crossings Remaining 7 Children on field: 15
+Child 0 exiting the field traveling: LEFT->RIGHT Children on Field: 14
+Child 33 entering the field traveling: LEFT->RIGHT Crossings Remaining 5 Children on field: 15
+Child 3 exiting the field traveling: LEFT->RIGHT Children on Field: 14
+Child 32 exiting the field traveling: LEFT->RIGHT Children on Field: 13
+Child 27 exiting the field traveling: LEFT->RIGHT Children on Field: 12
+Child 28 entering the field traveling: LEFT->RIGHT Crossings Remaining 5 Children on field: 13
+Child 18 exiting the field traveling: LEFT->RIGHT Children on Field: 12
+Child 19 entering the field traveling: LEFT->RIGHT Crossings Remaining 6 Children on field: 13
+Child 39 entering the field traveling: LEFT->RIGHT Crossings Remaining 5 Children on field: 14
+Child 33 exiting the field traveling: LEFT->RIGHT Children on Field: 13
+Child 28 exiting the field traveling: LEFT->RIGHT Children on Field: 12
+Child 9 entering the field traveling: LEFT->RIGHT Crossings Remaining 6 Children on field: 13
+Child 30 entering the field traveling: LEFT->RIGHT Crossings Remaining 5 Children on field: 14
+Child 19 exiting the field traveling: LEFT->RIGHT Children on Field: 13
+Child 16 entering the field traveling: LEFT->RIGHT Crossings Remaining 4 Children on field: 14
+Child 26 entering the field traveling: LEFT->RIGHT Crossings Remaining 3 Children on field: 15
+Child 39 exiting the field traveling: LEFT->RIGHT Children on Field: 14
+Child 7 entering the field traveling: LEFT->RIGHT Crossings Remaining 6 Children on field: 15
+Child 14 entering the field traveling: LEFT->RIGHT Crossings Remaining 4 Children on field: 16
+Teacher indicating unsafe to run
+Child 9 exiting the field traveling: LEFT->RIGHT Children on Field: 15
+Child 37 exiting the field traveling: LEFT->RIGHT Children on Field: 14
+Child 30 exiting the field traveling: LEFT->RIGHT Children on Field: 13
+Child 23 exiting the field traveling: LEFT->RIGHT Children on Field: 12
+Child 38 exiting the field traveling: LEFT->RIGHT Children on Field: 11
+Child 24 exiting the field traveling: LEFT->RIGHT Children on Field: 10
+Child 5 exiting the field traveling: LEFT->RIGHT Children on Field: 9
+Child 6 exiting the field traveling: LEFT->RIGHT Children on Field: 8
+Child 12 exiting the field traveling: LEFT->RIGHT Children on Field: 7
+Child 31 exiting the field traveling: LEFT->RIGHT Children on Field: 6
+Child 34 exiting the field traveling: LEFT->RIGHT Children on Field: 5
+Child 20 exiting the field traveling: LEFT->RIGHT Children on Field: 4
+Child 26 exiting the field traveling: LEFT->RIGHT Children on Field: 3
+Child 16 exiting the field traveling: LEFT->RIGHT Children on Field: 2
+Child 7 exiting the field traveling: LEFT->RIGHT Children on Field: 1
+Child 14 exiting the field traveling: LEFT->RIGHT Children on Field: 0
+Teacher sees field is clear
+Teacher indicating safe to run RIGHT->LEFT
+Child 16 entering the field traveling: RIGHT->LEFT Crossings Remaining 3 Children on field: 1
+Child 7 entering the field traveling: RIGHT->LEFT Crossings Remaining 5 Children on field: 2
+Child 17 entering the field traveling: RIGHT->LEFT Crossings Remaining 7 Children on field: 3
+Child 25 entering the field traveling: RIGHT->LEFT Crossings Remaining 4 Children on field: 4
+Child 21 entering the field traveling: RIGHT->LEFT Crossings Remaining 6 Children on field: 5
+Child 4 entering the field traveling: RIGHT->LEFT Crossings Remaining 5 Children on field: 6
+Child 29 entering the field traveling: RIGHT->LEFT Crossings Remaining 4 Children on field: 7
+Child 10 entering the field traveling: RIGHT->LEFT Crossings Remaining 1 Children on field: 8
+Child 22 entering the field traveling: RIGHT->LEFT Crossings Remaining 2 Children on field: 9
+Child 15 entering the field traveling: RIGHT->LEFT Crossings Remaining 5 Children on field: 10
+Child 3 entering the field traveling: RIGHT->LEFT Crossings Remaining 5 Children on field: 11
+Child 16 exiting the field traveling: RIGHT->LEFT Children on Field: 10
+Child 36 entering the field traveling: RIGHT->LEFT Crossings Remaining 6 Children on field: 11
+Child 17 exiting the field traveling: RIGHT->LEFT Children on Field: 10
+Child 27 entering the field traveling: RIGHT->LEFT Crossings Remaining 4 Children on field: 11
+Child 4 exiting the field traveling: RIGHT->LEFT Children on Field: 10
+Child 7 exiting the field traveling: RIGHT->LEFT Children on Field: 9
+Child 22 exiting the field traveling: RIGHT->LEFT Children on Field: 8
+Child 0 entering the field traveling: RIGHT->LEFT Crossings Remaining 1 Children on field: 9
+Child 21 exiting the field traveling: RIGHT->LEFT Children on Field: 8
+Child 15 exiting the field traveling: RIGHT->LEFT Children on Field: 7
+Child 18 entering the field traveling: RIGHT->LEFT Crossings Remaining 3 Children on field: 8
+Teacher indicating unsafe to run
+Child 3 exiting the field traveling: RIGHT->LEFT Children on Field: 7
+Child 29 exiting the field traveling: RIGHT->LEFT Children on Field: 6
+Child 25 exiting the field traveling: RIGHT->LEFT Children on Field: 5
+Child 36 exiting the field traveling: RIGHT->LEFT Children on Field: 4
+Child 10 exiting the field traveling: RIGHT->LEFT Children on Field: 3
+Child 27 exiting the field traveling: RIGHT->LEFT Children on Field: 2
+Child 10 has finished all crossings
+Child 18 exiting the field traveling: RIGHT->LEFT Children on Field: 1
+Child 0 exiting the field traveling: RIGHT->LEFT Children on Field: 0
+Child 0 has finished all crossings
+Teacher sees field is clear
+Teacher indicating safe to run LEFT->RIGHT
+Child 21 entering the field traveling: LEFT->RIGHT Crossings Remaining 5 Children on field: 1
+Child 7 entering the field traveling: LEFT->RIGHT Crossings Remaining 4 Children on field: 2
+Child 27 entering the field traveling: LEFT->RIGHT Crossings Remaining 3 Children on field: 3
+Child 15 entering the field traveling: LEFT->RIGHT Crossings Remaining 4 Children on field: 4
+Child 1 entering the field traveling: LEFT->RIGHT Crossings Remaining 6 Children on field: 5
+Child 35 entering the field traveling: LEFT->RIGHT Crossings Remaining 3 Children on field: 6
+Child 16 entering the field traveling: LEFT->RIGHT Crossings Remaining 2 Children on field: 7
+Child 22 entering the field traveling: LEFT->RIGHT Crossings Remaining 1 Children on field: 8
+Child 17 entering the field traveling: LEFT->RIGHT Crossings Remaining 6 Children on field: 9
+Child 25 entering the field traveling: LEFT->RIGHT Crossings Remaining 3 Children on field: 10
+Child 4 entering the field traveling: LEFT->RIGHT Crossings Remaining 4 Children on field: 11
+Child 1 exiting the field traveling: LEFT->RIGHT Children on Field: 10
+Child 35 exiting the field traveling: LEFT->RIGHT Children on Field: 9
+Child 16 exiting the field traveling: LEFT->RIGHT Children on Field: 8
+Child 29 entering the field traveling: LEFT->RIGHT Crossings Remaining 3 Children on field: 9
+Child 17 exiting the field traveling: LEFT->RIGHT Children on Field: 8
+Child 3 entering the field traveling: LEFT->RIGHT Crossings Remaining 4 Children on field: 9
+Child 36 entering the field traveling: LEFT->RIGHT Crossings Remaining 5 Children on field: 10
+Child 8 entering the field traveling: LEFT->RIGHT Crossings Remaining 4 Children on field: 11
+Child 25 exiting the field traveling: LEFT->RIGHT Children on Field: 10
+Child 18 entering the field traveling: LEFT->RIGHT Crossings Remaining 2 Children on field: 11
+Child 13 entering the field traveling: LEFT->RIGHT Crossings Remaining 6 Children on field: 12
+Child 4 exiting the field traveling: LEFT->RIGHT Children on Field: 11
+Teacher indicating unsafe to run
+Child 21 exiting the field traveling: LEFT->RIGHT Children on Field: 10
+Child 7 exiting the field traveling: LEFT->RIGHT Children on Field: 9
+Child 3 exiting the field traveling: LEFT->RIGHT Children on Field: 8
+Child 27 exiting the field traveling: LEFT->RIGHT Children on Field: 7
+Child 15 exiting the field traveling: LEFT->RIGHT Children on Field: 6
+Child 8 exiting the field traveling: LEFT->RIGHT Children on Field: 5
+Child 29 exiting the field traveling: LEFT->RIGHT Children on Field: 4
+Child 36 exiting the field traveling: LEFT->RIGHT Children on Field: 3
+Child 18 exiting the field traveling: LEFT->RIGHT Children on Field: 2
+Child 22 exiting the field traveling: LEFT->RIGHT Children on Field: 1
+Child 22 has finished all crossings
+Child 13 exiting the field traveling: LEFT->RIGHT Children on Field: 0
+Teacher sees field is clear
+Teacher indicating safe to run RIGHT->LEFT
+Child 15 entering the field traveling: RIGHT->LEFT Crossings Remaining 3 Children on field: 1
+Child 36 entering the field traveling: RIGHT->LEFT Crossings Remaining 4 Children on field: 2
+Child 21 entering the field traveling: RIGHT->LEFT Crossings Remaining 4 Children on field: 3
+Child 27 entering the field traveling: RIGHT->LEFT Crossings Remaining 2 Children on field: 4
+Child 8 entering the field traveling: RIGHT->LEFT Crossings Remaining 3 Children on field: 5
+Child 29 entering the field traveling: RIGHT->LEFT Crossings Remaining 2 Children on field: 6
+Child 28 entering the field traveling: RIGHT->LEFT Crossings Remaining 4 Children on field: 7
+Child 11 entering the field traveling: RIGHT->LEFT Crossings Remaining 3 Children on field: 8
+Child 13 entering the field traveling: RIGHT->LEFT Crossings Remaining 5 Children on field: 9
+Child 32 entering the field traveling: RIGHT->LEFT Crossings Remaining 2 Children on field: 10
+Child 24 entering the field traveling: RIGHT->LEFT Crossings Remaining 4 Children on field: 11
+Child 33 entering the field traveling: RIGHT->LEFT Crossings Remaining 4 Children on field: 12
+Child 27 exiting the field traveling: RIGHT->LEFT Children on Field: 11
+Teacher indicating unsafe to run
+Child 29 exiting the field traveling: RIGHT->LEFT Children on Field: 10
+Child 11 exiting the field traveling: RIGHT->LEFT Children on Field: 9
+Child 13 exiting the field traveling: RIGHT->LEFT Children on Field: 8
+Child 21 exiting the field traveling: RIGHT->LEFT Children on Field: 7
+Child 36 exiting the field traveling: RIGHT->LEFT Children on Field: 6
+Child 15 exiting the field traveling: RIGHT->LEFT Children on Field: 5
+Child 8 exiting the field traveling: RIGHT->LEFT Children on Field: 4
+Child 28 exiting the field traveling: RIGHT->LEFT Children on Field: 3
+Child 32 exiting the field traveling: RIGHT->LEFT Children on Field: 2
+Child 33 exiting the field traveling: RIGHT->LEFT Children on Field: 1
+Child 24 exiting the field traveling: RIGHT->LEFT Children on Field: 0
+Teacher sees field is clear
+Teacher indicating safe to run LEFT->RIGHT
+Child 33 entering the field traveling: LEFT->RIGHT Crossings Remaining 3 Children on field: 1
+Child 28 entering the field traveling: LEFT->RIGHT Crossings Remaining 3 Children on field: 2
+Child 36 entering the field traveling: LEFT->RIGHT Crossings Remaining 3 Children on field: 3
+Child 21 entering the field traveling: LEFT->RIGHT Crossings Remaining 3 Children on field: 4
+Child 24 entering the field traveling: LEFT->RIGHT Crossings Remaining 3 Children on field: 5
+Child 32 entering the field traveling: LEFT->RIGHT Crossings Remaining 1 Children on field: 6
+Child 11 entering the field traveling: LEFT->RIGHT Crossings Remaining 2 Children on field: 7
+Teacher indicating unsafe to run
+Child 28 exiting the field traveling: LEFT->RIGHT Children on Field: 6
+Child 24 exiting the field traveling: LEFT->RIGHT Children on Field: 5
+Child 36 exiting the field traveling: LEFT->RIGHT Children on Field: 4
+Child 33 exiting the field traveling: LEFT->RIGHT Children on Field: 3
+Child 21 exiting the field traveling: LEFT->RIGHT Children on Field: 2
+Child 32 exiting the field traveling: LEFT->RIGHT Children on Field: 1
+Child 32 has finished all crossings
+Child 11 exiting the field traveling: LEFT->RIGHT Children on Field: 0
+Teacher sees field is clear
+Teacher indicating safe to run RIGHT->LEFT
+Child 36 entering the field traveling: RIGHT->LEFT Crossings Remaining 2 Children on field: 1
+Child 33 entering the field traveling: RIGHT->LEFT Crossings Remaining 2 Children on field: 2
+Child 12 entering the field traveling: RIGHT->LEFT Crossings Remaining 3 Children on field: 3
+Child 39 entering the field traveling: RIGHT->LEFT Crossings Remaining 4 Children on field: 4
+Child 11 entering the field traveling: RIGHT->LEFT Crossings Remaining 1 Children on field: 5
+Child 31 entering the field traveling: RIGHT->LEFT Crossings Remaining 2 Children on field: 6
+Child 30 entering the field traveling: RIGHT->LEFT Crossings Remaining 4 Children on field: 7
+Child 5 entering the field traveling: RIGHT->LEFT Crossings Remaining 3 Children on field: 8
+Child 14 entering the field traveling: RIGHT->LEFT Crossings Remaining 3 Children on field: 9
+Teacher indicating unsafe to run
+Child 36 exiting the field traveling: RIGHT->LEFT Children on Field: 8
+Child 33 exiting the field traveling: RIGHT->LEFT Children on Field: 7
+Child 12 exiting the field traveling: RIGHT->LEFT Children on Field: 6
+Child 11 exiting the field traveling: RIGHT->LEFT Children on Field: 5
+Child 11 has finished all crossings
+Child 39 exiting the field traveling: RIGHT->LEFT Children on Field: 4
+Child 30 exiting the field traveling: RIGHT->LEFT Children on Field: 3
+Child 31 exiting the field traveling: RIGHT->LEFT Children on Field: 2
+Child 14 exiting the field traveling: RIGHT->LEFT Children on Field: 1
+Child 5 exiting the field traveling: RIGHT->LEFT Children on Field: 0
+Teacher sees field is clear
+Teacher indicating safe to run LEFT->RIGHT
+Child 33 entering the field traveling: LEFT->RIGHT Crossings Remaining 1 Children on field: 1
+Child 14 entering the field traveling: LEFT->RIGHT Crossings Remaining 2 Children on field: 2
+Child 36 entering the field traveling: LEFT->RIGHT Crossings Remaining 1 Children on field: 3
+Child 8 entering the field traveling: LEFT->RIGHT Crossings Remaining 2 Children on field: 4
+Child 5 entering the field traveling: LEFT->RIGHT Crossings Remaining 2 Children on field: 5
+Child 27 entering the field traveling: LEFT->RIGHT Crossings Remaining 1 Children on field: 6
+Child 13 entering the field traveling: LEFT->RIGHT Crossings Remaining 4 Children on field: 7
+Child 29 entering the field traveling: LEFT->RIGHT Crossings Remaining 1 Children on field: 8
+Child 12 entering the field traveling: LEFT->RIGHT Crossings Remaining 2 Children on field: 9
+Child 39 entering the field traveling: LEFT->RIGHT Crossings Remaining 3 Children on field: 10
+Child 30 entering the field traveling: LEFT->RIGHT Crossings Remaining 3 Children on field: 11
+Child 31 entering the field traveling: LEFT->RIGHT Crossings Remaining 1 Children on field: 12
+Teacher indicating unsafe to run
+Child 14 exiting the field traveling: LEFT->RIGHT Children on Field: 11
+Child 36 exiting the field traveling: LEFT->RIGHT Children on Field: 10
+Child 12 exiting the field traveling: LEFT->RIGHT Children on Field: 9
+Child 36 has finished all crossings
+Child 33 exiting the field traveling: LEFT->RIGHT Children on Field: 8
+Child 39 exiting the field traveling: LEFT->RIGHT Children on Field: 7
+Child 33 has finished all crossings
+Child 29 exiting the field traveling: LEFT->RIGHT Children on Field: 6
+Child 29 has finished all crossings
+Child 5 exiting the field traveling: LEFT->RIGHT Children on Field: 5
+Child 8 exiting the field traveling: LEFT->RIGHT Children on Field: 4
+Child 30 exiting the field traveling: LEFT->RIGHT Children on Field: 3
+Child 31 exiting the field traveling: LEFT->RIGHT Children on Field: 2
+Child 31 has finished all crossings
+Child 13 exiting the field traveling: LEFT->RIGHT Children on Field: 1
+Child 27 exiting the field traveling: LEFT->RIGHT Children on Field: 0
+Teacher sees field is clear
+Child 27 has finished all crossings
+Teacher indicating safe to run RIGHT->LEFT
+Child 23 entering the field traveling: RIGHT->LEFT Crossings Remaining 2 Children on field: 1
+Child 13 entering the field traveling: RIGHT->LEFT Crossings Remaining 3 Children on field: 2
+Child 6 entering the field traveling: RIGHT->LEFT Crossings Remaining 1 Children on field: 3
+Child 26 entering the field traveling: RIGHT->LEFT Crossings Remaining 2 Children on field: 4
+Child 35 entering the field traveling: RIGHT->LEFT Crossings Remaining 2 Children on field: 5
+Child 4 entering the field traveling: RIGHT->LEFT Crossings Remaining 3 Children on field: 6
+Child 9 entering the field traveling: RIGHT->LEFT Crossings Remaining 5 Children on field: 7
+Child 16 entering the field traveling: RIGHT->LEFT Crossings Remaining 1 Children on field: 8
+Child 1 entering the field traveling: RIGHT->LEFT Crossings Remaining 5 Children on field: 9
+Child 25 entering the field traveling: RIGHT->LEFT Crossings Remaining 2 Children on field: 10
+Child 23 exiting the field traveling: RIGHT->LEFT Children on Field: 9
+Child 34 entering the field traveling: RIGHT->LEFT Crossings Remaining 6 Children on field: 10
+Child 18 entering the field traveling: RIGHT->LEFT Crossings Remaining 1 Children on field: 11
+Child 9 exiting the field traveling: RIGHT->LEFT Children on Field: 10
+Child 13 exiting the field traveling: RIGHT->LEFT Children on Field: 9
+Child 26 exiting the field traveling: RIGHT->LEFT Children on Field: 8
+Child 4 exiting the field traveling: RIGHT->LEFT Children on Field: 7
+Child 19 entering the field traveling: RIGHT->LEFT Crossings Remaining 5 Children on field: 8
+Child 25 exiting the field traveling: RIGHT->LEFT Children on Field: 7
+Child 3 entering the field traveling: RIGHT->LEFT Crossings Remaining 3 Children on field: 8
+Child 16 exiting the field traveling: RIGHT->LEFT Children on Field: 7
+Child 16 has finished all crossings
+Child 28 entering the field traveling: RIGHT->LEFT Crossings Remaining 2 Children on field: 8
+Child 24 entering the field traveling: RIGHT->LEFT Crossings Remaining 2 Children on field: 9
+Child 35 exiting the field traveling: RIGHT->LEFT Children on Field: 8
+Child 6 exiting the field traveling: RIGHT->LEFT Children on Field: 7
+Child 6 has finished all crossings
+Child 17 entering the field traveling: RIGHT->LEFT Crossings Remaining 5 Children on field: 8
+Teacher indicating unsafe to run
+Child 34 exiting the field traveling: RIGHT->LEFT Children on Field: 7
+Child 1 exiting the field traveling: RIGHT->LEFT Children on Field: 6
+Child 18 exiting the field traveling: RIGHT->LEFT Children on Field: 5
+Child 18 has finished all crossings
+Child 19 exiting the field traveling: RIGHT->LEFT Children on Field: 4
+Child 3 exiting the field traveling: RIGHT->LEFT Children on Field: 3
+Child 24 exiting the field traveling: RIGHT->LEFT Children on Field: 2
+Child 17 exiting the field traveling: RIGHT->LEFT Children on Field: 1
+Child 28 exiting the field traveling: RIGHT->LEFT Children on Field: 0
+Teacher sees field is clear
+Teacher indicating safe to run LEFT->RIGHT
+Child 15 entering the field traveling: LEFT->RIGHT Crossings Remaining 2 Children on field: 1
+Child 34 entering the field traveling: LEFT->RIGHT Crossings Remaining 5 Children on field: 2
+Child 9 entering the field traveling: LEFT->RIGHT Crossings Remaining 4 Children on field: 3
+Child 23 entering the field traveling: LEFT->RIGHT Crossings Remaining 1 Children on field: 4
+Child 35 entering the field traveling: LEFT->RIGHT Crossings Remaining 1 Children on field: 5
+Child 4 entering the field traveling: LEFT->RIGHT Crossings Remaining 2 Children on field: 6
+Teacher indicating unsafe to run
+Child 15 exiting the field traveling: LEFT->RIGHT Children on Field: 5
+Child 34 exiting the field traveling: LEFT->RIGHT Children on Field: 4
+Child 23 exiting the field traveling: LEFT->RIGHT Children on Field: 3
+Child 23 has finished all crossings
+Child 35 exiting the field traveling: LEFT->RIGHT Children on Field: 2
+Child 4 exiting the field traveling: LEFT->RIGHT Children on Field: 1
+Child 35 has finished all crossings
+Child 9 exiting the field traveling: LEFT->RIGHT Children on Field: 0
+Teacher sees field is clear
+Teacher indicating safe to run RIGHT->LEFT
+Child 4 entering the field traveling: RIGHT->LEFT Crossings Remaining 1 Children on field: 1
+Child 34 entering the field traveling: RIGHT->LEFT Crossings Remaining 4 Children on field: 2
+Child 7 entering the field traveling: RIGHT->LEFT Crossings Remaining 3 Children on field: 3
+Child 20 entering the field traveling: RIGHT->LEFT Crossings Remaining 6 Children on field: 4
+Child 38 entering the field traveling: RIGHT->LEFT Crossings Remaining 6 Children on field: 5
+Child 30 entering the field traveling: RIGHT->LEFT Crossings Remaining 2 Children on field: 6
+Child 37 entering the field traveling: RIGHT->LEFT Crossings Remaining 6 Children on field: 7
+Child 9 entering the field traveling: RIGHT->LEFT Crossings Remaining 3 Children on field: 8
+Child 21 entering the field traveling: RIGHT->LEFT Crossings Remaining 2 Children on field: 9
+Teacher indicating unsafe to run
+Child 4 exiting the field traveling: RIGHT->LEFT Children on Field: 8
+Child 4 has finished all crossings
+Child 34 exiting the field traveling: RIGHT->LEFT Children on Field: 7
+Child 20 exiting the field traveling: RIGHT->LEFT Children on Field: 6
+Child 30 exiting the field traveling: RIGHT->LEFT Children on Field: 5
+Child 7 exiting the field traveling: RIGHT->LEFT Children on Field: 4
+Child 38 exiting the field traveling: RIGHT->LEFT Children on Field: 3
+Child 9 exiting the field traveling: RIGHT->LEFT Children on Field: 2
+Child 21 exiting the field traveling: RIGHT->LEFT Children on Field: 1
+Child 37 exiting the field traveling: RIGHT->LEFT Children on Field: 0
+Teacher sees field is clear
+Teacher indicating safe to run LEFT->RIGHT
+Child 9 entering the field traveling: LEFT->RIGHT Crossings Remaining 2 Children on field: 1
+Child 20 entering the field traveling: LEFT->RIGHT Crossings Remaining 5 Children on field: 2
+Child 30 entering the field traveling: LEFT->RIGHT Crossings Remaining 1 Children on field: 3
+Child 25 entering the field traveling: LEFT->RIGHT Crossings Remaining 1 Children on field: 4
+Child 21 entering the field traveling: LEFT->RIGHT Crossings Remaining 1 Children on field: 5
+Child 26 entering the field traveling: LEFT->RIGHT Crossings Remaining 1 Children on field: 6
+Child 13 entering the field traveling: LEFT->RIGHT Crossings Remaining 2 Children on field: 7
+Child 28 entering the field traveling: LEFT->RIGHT Crossings Remaining 1 Children on field: 8
+Child 37 entering the field traveling: LEFT->RIGHT Crossings Remaining 5 Children on field: 9
+Child 3 entering the field traveling: LEFT->RIGHT Crossings Remaining 2 Children on field: 10
+Child 24 entering the field traveling: LEFT->RIGHT Crossings Remaining 1 Children on field: 11
+Child 17 entering the field traveling: LEFT->RIGHT Crossings Remaining 4 Children on field: 12
+Child 34 entering the field traveling: LEFT->RIGHT Crossings Remaining 3 Children on field: 13
+Child 19 entering the field traveling: LEFT->RIGHT Crossings Remaining 4 Children on field: 14
+Child 38 entering the field traveling: LEFT->RIGHT Crossings Remaining 5 Children on field: 15
+Child 37 exiting the field traveling: LEFT->RIGHT Children on Field: 14
+Child 24 exiting the field traveling: LEFT->RIGHT Children on Field: 13
+Child 24 has finished all crossings
+Child 17 exiting the field traveling: LEFT->RIGHT Children on Field: 12
+Child 7 entering the field traveling: LEFT->RIGHT Crossings Remaining 2 Children on field: 13
+Child 3 exiting the field traveling: LEFT->RIGHT Children on Field: 12
+Child 19 exiting the field traveling: LEFT->RIGHT Children on Field: 11
+Child 38 exiting the field traveling: LEFT->RIGHT Children on Field: 10
+Teacher indicating unsafe to run
+Child 30 exiting the field traveling: LEFT->RIGHT Children on Field: 9
+Child 25 exiting the field traveling: LEFT->RIGHT Children on Field: 8
+Child 30 has finished all crossings
+Child 25 has finished all crossings
+Child 28 exiting the field traveling: LEFT->RIGHT Children on Field: 7
+Child 28 has finished all crossings
+Child 7 exiting the field traveling: LEFT->RIGHT Children on Field: 6
+Child 26 exiting the field traveling: LEFT->RIGHT Children on Field: 5
+Child 20 exiting the field traveling: LEFT->RIGHT Children on Field: 4
+Child 21 exiting the field traveling: LEFT->RIGHT Children on Field: 3
+Child 26 has finished all crossings
+Child 13 exiting the field traveling: LEFT->RIGHT Children on Field: 2
+Child 34 exiting the field traveling: LEFT->RIGHT Children on Field: 1
+Child 21 has finished all crossings
+Child 9 exiting the field traveling: LEFT->RIGHT Children on Field: 0
+Teacher sees field is clear
+Teacher indicating safe to run RIGHT->LEFT
+Child 3 entering the field traveling: RIGHT->LEFT Crossings Remaining 1 Children on field: 1
+Child 37 entering the field traveling: RIGHT->LEFT Crossings Remaining 4 Children on field: 2
+Child 7 entering the field traveling: RIGHT->LEFT Crossings Remaining 1 Children on field: 3
+Child 38 entering the field traveling: RIGHT->LEFT Crossings Remaining 4 Children on field: 4
+Child 5 entering the field traveling: RIGHT->LEFT Crossings Remaining 1 Children on field: 5
+Child 20 entering the field traveling: RIGHT->LEFT Crossings Remaining 4 Children on field: 6
+Child 13 entering the field traveling: RIGHT->LEFT Crossings Remaining 1 Children on field: 7
+Child 39 entering the field traveling: RIGHT->LEFT Crossings Remaining 2 Children on field: 8
+Child 8 entering the field traveling: RIGHT->LEFT Crossings Remaining 1 Children on field: 9
+Child 34 entering the field traveling: RIGHT->LEFT Crossings Remaining 2 Children on field: 10
+Child 15 entering the field traveling: RIGHT->LEFT Crossings Remaining 1 Children on field: 11
+Child 14 entering the field traveling: RIGHT->LEFT Crossings Remaining 1 Children on field: 12
+Child 17 entering the field traveling: RIGHT->LEFT Crossings Remaining 3 Children on field: 13
+Child 12 entering the field traveling: RIGHT->LEFT Crossings Remaining 1 Children on field: 14
+Teacher indicating unsafe to run
+Child 5 exiting the field traveling: RIGHT->LEFT Children on Field: 13
+Child 5 has finished all crossings
+Child 3 exiting the field traveling: RIGHT->LEFT Children on Field: 12
+Child 3 has finished all crossings
+Child 7 exiting the field traveling: RIGHT->LEFT Children on Field: 11
+Child 7 has finished all crossings
+Child 13 exiting the field traveling: RIGHT->LEFT Children on Field: 10
+Child 13 has finished all crossings
+Child 37 exiting the field traveling: RIGHT->LEFT Children on Field: 9
+Child 20 exiting the field traveling: RIGHT->LEFT Children on Field: 8
+Child 8 exiting the field traveling: RIGHT->LEFT Children on Field: 7
+Child 8 has finished all crossings
+Child 38 exiting the field traveling: RIGHT->LEFT Children on Field: 6
+Child 12 exiting the field traveling: RIGHT->LEFT Children on Field: 5
+Child 12 has finished all crossings
+Child 34 exiting the field traveling: RIGHT->LEFT Children on Field: 4
+Child 15 exiting the field traveling: RIGHT->LEFT Children on Field: 3
+Child 15 has finished all crossings
+Child 14 exiting the field traveling: RIGHT->LEFT Children on Field: 2
+Child 14 has finished all crossings
+Child 39 exiting the field traveling: RIGHT->LEFT Children on Field: 1
+Child 17 exiting the field traveling: RIGHT->LEFT Children on Field: 0
+Teacher sees field is clear
+Teacher indicating safe to run LEFT->RIGHT
+Child 37 entering the field traveling: LEFT->RIGHT Crossings Remaining 3 Children on field: 1
+Child 17 entering the field traveling: LEFT->RIGHT Crossings Remaining 2 Children on field: 2
+Child 20 entering the field traveling: LEFT->RIGHT Crossings Remaining 3 Children on field: 3
+Child 34 entering the field traveling: LEFT->RIGHT Crossings Remaining 1 Children on field: 4
+Child 39 entering the field traveling: LEFT->RIGHT Crossings Remaining 1 Children on field: 5
+Child 38 entering the field traveling: LEFT->RIGHT Crossings Remaining 3 Children on field: 6
+Child 1 entering the field traveling: LEFT->RIGHT Crossings Remaining 4 Children on field: 7
+Child 17 exiting the field traveling: LEFT->RIGHT Children on Field: 6
+Child 37 exiting the field traveling: LEFT->RIGHT Children on Field: 5
+Teacher indicating unsafe to run
+Child 20 exiting the field traveling: LEFT->RIGHT Children on Field: 4
+Child 39 exiting the field traveling: LEFT->RIGHT Children on Field: 3
+Child 39 has finished all crossings
+Child 38 exiting the field traveling: LEFT->RIGHT Children on Field: 2
+Child 34 exiting the field traveling: LEFT->RIGHT Children on Field: 1
+Child 34 has finished all crossings
+Child 1 exiting the field traveling: LEFT->RIGHT Children on Field: 0
+Teacher sees field is clear
+Teacher indicating safe to run RIGHT->LEFT
+Child 38 entering the field traveling: RIGHT->LEFT Crossings Remaining 2 Children on field: 1
+Child 17 entering the field traveling: RIGHT->LEFT Crossings Remaining 1 Children on field: 2
+Child 20 entering the field traveling: RIGHT->LEFT Crossings Remaining 2 Children on field: 3
+Child 19 entering the field traveling: RIGHT->LEFT Crossings Remaining 3 Children on field: 4
+Child 37 entering the field traveling: RIGHT->LEFT Crossings Remaining 2 Children on field: 5
+Child 9 entering the field traveling: RIGHT->LEFT Crossings Remaining 1 Children on field: 6
+Child 1 entering the field traveling: RIGHT->LEFT Crossings Remaining 3 Children on field: 7
+Teacher indicating unsafe to run
+Child 17 exiting the field traveling: RIGHT->LEFT Children on Field: 6
+Child 17 has finished all crossings
+Child 38 exiting the field traveling: RIGHT->LEFT Children on Field: 5
+Child 37 exiting the field traveling: RIGHT->LEFT Children on Field: 4
+Child 19 exiting the field traveling: RIGHT->LEFT Children on Field: 3
+Child 9 exiting the field traveling: RIGHT->LEFT Children on Field: 2
+Child 9 has finished all crossings
+Child 20 exiting the field traveling: RIGHT->LEFT Children on Field: 1
+Child 1 exiting the field traveling: RIGHT->LEFT Children on Field: 0
+Teacher sees field is clear
+Teacher indicating safe to run LEFT->RIGHT
+Child 19 entering the field traveling: LEFT->RIGHT Crossings Remaining 2 Children on field: 1
+Child 20 entering the field traveling: LEFT->RIGHT Crossings Remaining 1 Children on field: 2
+Child 37 entering the field traveling: LEFT->RIGHT Crossings Remaining 1 Children on field: 3
+Child 38 entering the field traveling: LEFT->RIGHT Crossings Remaining 1 Children on field: 4
+Child 1 entering the field traveling: LEFT->RIGHT Crossings Remaining 2 Children on field: 5
+Child 38 exiting the field traveling: LEFT->RIGHT Children on Field: 4
+Child 38 has finished all crossings
+Child 20 exiting the field traveling: LEFT->RIGHT Children on Field: 3
+Child 20 has finished all crossings
+Child 37 exiting the field traveling: LEFT->RIGHT Children on Field: 2
+Child 37 has finished all crossings
+Teacher indicating unsafe to run
+Child 19 exiting the field traveling: LEFT->RIGHT Children on Field: 1
+Child 1 exiting the field traveling: LEFT->RIGHT Children on Field: 0
+Teacher sees field is clear
+Teacher indicating safe to run RIGHT->LEFT
+Teacher indicating unsafe to run
+Teacher sees field is clear
+Teacher indicating safe to run LEFT->RIGHT
+Teacher indicating unsafe to run
+Teacher sees field is clear
+Teacher indicating safe to run RIGHT->LEFT
+Child 1 entering the field traveling: RIGHT->LEFT Crossings Remaining 1 Children on field: 1
+Child 19 entering the field traveling: RIGHT->LEFT Crossings Remaining 1 Children on field: 2
+Teacher indicating unsafe to run
+Child 1 exiting the field traveling: RIGHT->LEFT Children on Field: 1
+Child 1 has finished all crossings
+Child 19 exiting the field traveling: RIGHT->LEFT Children on Field: 0
+Child 19 has finished all crossings
+Teacher sees field is clear
+Teacher indicating safe to run LEFT->RIGHT
+Teacher indicating unsafe to run
+Teacher sees field is clear
+Teacher indicating safe to run RIGHT->LEFT
+Teacher indicating unsafe to run
+Teacher sees field is clear
+Teacher indicating safe to run LEFT->RIGHT
+Teacher indicating unsafe to run
+Teacher sees field is clear
+Teacher indicating safe to run RIGHT->LEFT
+Teacher indicating unsafe to run
+Teacher sees field is clear
+Teacher indicating safe to run LEFT->RIGHT
+Teacher indicating unsafe to run
+Teacher sees field is clear
+Teacher has finished
+Simulation ended
+Child 0 waited a total of 9200289 ns
+Child 1 waited a total of 16156924 ns
+Child 2 waited a total of 5884561 ns
+Child 3 waited a total of 19365554 ns
+Child 4 waited a total of 19288268 ns
+Child 5 waited a total of 15014802 ns
+Child 6 waited a total of 16143405 ns
+Child 7 waited a total of 18390328 ns
+Child 8 waited a total of 17075876 ns
+Child 9 waited a total of 18288631 ns
+Child 10 waited a total of 12755294 ns
+Child 11 waited a total of 11482403 ns
+Child 12 waited a total of 16471409 ns
+Child 13 waited a total of 13756842 ns
+Child 14 waited a total of 15795551 ns
+Child 15 waited a total of 15609485 ns
+Child 16 waited a total of 17963286 ns
+Child 17 waited a total of 18312842 ns
+Child 18 waited a total of 17809658 ns
+Child 19 waited a total of 21969423 ns
+Child 20 waited a total of 19353151 ns
+Child 21 waited a total of 17844452 ns
+Child 22 waited a total of 12127485 ns
+Child 23 waited a total of 17199424 ns
+Child 24 waited a total of 14451858 ns
+Child 25 waited a total of 18390735 ns
+Child 26 waited a total of 17797134 ns
+Child 27 waited a total of 13966414 ns
+Child 28 waited a total of 17526798 ns
+Child 29 waited a total of 15512164 ns
+Child 30 waited a total of 16206980 ns
+Child 31 waited a total of 13851764 ns
+Child 32 waited a total of 15565352 ns
+Child 33 waited a total of 15925802 ns
+Child 34 waited a total of 18342088 ns
+Child 35 waited a total of 17564231 ns
+Child 36 waited a total of 13477248 ns
+Child 37 waited a total of 18498155 ns
+Child 38 waited a total of 19871335 ns
+Child 39 waited a total of 17962308 ns

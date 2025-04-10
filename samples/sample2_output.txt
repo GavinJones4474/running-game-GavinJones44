@@ -1,0 +1,21 @@
+Field Parameters
+Initial Children - Left Side:1 Right Side:1
+Teacher - Time before flipping direction:100
+Child 0 - Crossing Time:20 Rest Time:100 Crossing Count:1 Initial Direction:LEFT->RIGHT
+Child 1 - Crossing Time:20 Rest Time:100 Crossing Count:1 Initial Direction:RIGHT->LEFT
+Teacher indicating safe to run LEFT->RIGHT
+Child 0 entering the field traveling: LEFT->RIGHT Crossings Remaining 1 Children on field: 1
+Child 0 exiting the field traveling: LEFT->RIGHT Children on Field: 0
+Child 0 has finished all crossings
+Teacher indicating unsafe to run
+Teacher sees field is clear
+Teacher indicating safe to run RIGHT->LEFT
+Child 1 entering the field traveling: RIGHT->LEFT Crossings Remaining 1 Children on field: 1
+Child 1 exiting the field traveling: RIGHT->LEFT Children on Field: 0
+Child 1 has finished all crossings
+Teacher indicating unsafe to run
+Teacher sees field is clear
+Teacher has finished
+Simulation ended
+Child 0 waited a total of 133 ns
+Child 1 waited a total of 344683 ns
