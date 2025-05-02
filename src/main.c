@@ -160,6 +160,7 @@ void* teacher_thread(void* args) {
             direction = LEFT_TO_RIGHT;
         }
     }
+    return NULL;
 }
 
 /**
@@ -191,8 +192,10 @@ int main(int argc, char* argv[]) {
     int left_children;
     int right_children;
     int allowed_to_run_time;
-    fscanf(input, "%d %d %d %d %d", &left_children, &right_children, &allowed_to_run_time);
+    fscanf(input, "%d %d %d", &left_children, &right_children, &allowed_to_run_time);
 
+    current_running_count = left_children + right_children;
+    running = true;
     pthread_t teacher;
     pthread_create(&teacher, NULL, teacher_thread, &allowed_to_run_time);
 

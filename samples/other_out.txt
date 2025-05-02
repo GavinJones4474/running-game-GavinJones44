@@ -1,0 +1,7 @@
+Field Parameters
+Initial Children - Left Side:3 Right Side:0
+Teacher - Time before flipping direction:120
+Child 0 - Crossing Time:6 Rest Time:30 Crossing Count:3 Initial Direction:LEFT->RIGHT
+Child 1 - Crossing Time:10 Rest Time:50 Crossing Count:2 Initial Direction:LEFT->RIGHT
+Child 2 - Crossing Time:12 Rest Time:40 Crossing Count:1 Initial Direction:LEFT->RIGHT
+(Simulation Output Follows...)

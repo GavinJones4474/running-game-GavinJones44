@@ -1,0 +1,13 @@
+Field Parameters
+Initial Children - Left Side:5 Right Side:5
+Teacher - Time before flipping direction:150
+Child 0 - Crossing Time:8 Rest Time:40 Crossing Count:12 Initial Direction:LEFT->RIGHT
+Child 1 - Crossing Time:8 Rest Time:40 Crossing Count:12 Initial Direction:LEFT->RIGHT
+Child 2 - Crossing Time:8 Rest Time:40 Crossing Count:12 Initial Direction:LEFT->RIGHT
+Child 3 - Crossing Time:8 Rest Time:40 Crossing Count:12 Initial Direction:LEFT->RIGHT
+Child 4 - Crossing Time:8 Rest Time:40 Crossing Count:12 Initial Direction:LEFT->RIGHT
+Child 5 - Crossing Time:10 Rest Time:50 Crossing Count:12 Initial Direction:RIGHT->LEFT
+Child 6 - Crossing Time:10 Rest Time:50 Crossing Count:12 Initial Direction:RIGHT->LEFT
+Child 7 - Crossing Time:10 Rest Time:50 Crossing Count:12 Initial Direction:RIGHT->LEFT
+Child 8 - Crossing Time:10 Rest Time:50 Crossing Count:12 Initial Direction:RIGHT->LEFT
+Child 9 - Crossing Time:10 Rest Time:50 Crossing Count:12 Initial Direction:RIGHT->LEFT
